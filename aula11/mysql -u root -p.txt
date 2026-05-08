@@ -1,0 +1,17 @@
+mysql -u root -p
+
+ use bd_aula11;
+
+
+CREATE TABLE tb_produtos (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	produto VARCHAR(255),
+	preco DECIMAL(10, 2),
+	vendidos INT
+)
+
+SHOW VARIABLES LIKE 'secure_file_priv';
+
+SHOW VARIABLES LIKE 'local_infile';
+
+SET GLOBAL local_infile=1;
